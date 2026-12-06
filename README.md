@@ -1,5 +1,11 @@
 # Internet/Externet-Minimalism Technology
-The new era of Computer's Nets (Internet www. with security "invisibled" vpn-s and more prefered now open Externet ecn./extn./ocnet./...) is here! The free http-nodes ocnetsites with Open Sourse Transparent Development Standard (OS.TDS) is ready. This standard is easy to use for strongly publishing of the content aims. The script was written in PHP, includes one single index.php file few hundred bytes long. The http sites on the base of this technology is very fast and usefull good in the Extern Computers Net (ecn.) with home or office's relative slow machines and low WiFi connections each to others local nets. It support easy for manage of the  server's content, make it transparent and fast. Only usefull data content elements could be placed on a host of HTTP server and only usefull informations could be created in the HTML document. 
+Auto-publisher is a site builder program (CMS) made for the fastest and simplest publication of documents, media and other resources. It is enough just to upload the file to the working directory and it will automatically become available to visitors through the simplest interface.
+Program Features -
+1 Minimum amount of code (starting with one file)
+2 Ultra-low connection speed and power needs of the user's computer
+3 Simplest form of content management - easily download, delete content files
+4 automated recognition of the file format and formation of an HTML page with a player if The latest version of the program is automatically launched by file name. ID format index _ 2.x.x.php
+Allows you to simply add a new version to the root directory and the program will select it to start.необходим
 This standard is good for publish the rich content in the relative slow local computers in the Externet. We are ready to leave the internal computer's net owned by corp. ICANN  - www - Internet and start use the Free Open Physical Computer's Net - Externet. 
 ----------------------------------------------
 The era of baroque in the computer's net www (internet owned by corp. ICANN) is coming to the end. Our world is now entering a new era of classic interaction between form and content of ocnetsites (open computer's net sites).
